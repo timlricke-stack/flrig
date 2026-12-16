@@ -1,18 +1,55 @@
 ---
 title: Wavelog
-description: A self-hosted web logbook for radio amateurs.
+description: The self-hosted logbook for radio amateurs. Log your QSOs from anywhere.
 ---
 
-Wavelog is a self-hosted PHP web application for logging QSOs. It runs on your own server and you use it from any browser.
+<img src="https://raw.githubusercontent.com/wavelog/wavelog/refs/heads/master/assets/logo/wavelog_logo_darkly.png" alt="Wavelog" width="240" />
+
+Wavelog is a self-hosted PHP application for logging your amateur radio contacts from anywhere. All you need is a web browser and an internet connection.
+
+Wavelog is an enhanced fork of Cloudlog by MM9SQL. It is free, MIT-licensed software, built by radio amateurs for radio amateurs.
 
 ## What it does
 
-- Log QSO contacts and keep several station profiles.
+- Log QSO contacts from any browser, at home or away.
+- Keep several station profiles in one logbook.
 - Manage QSL cards.
 - Track award progress.
 - Connect other software through its REST API.
-- Tune your radio from the log with [WavelogGate](/waveloggate).
+- Get CAT data from your rig into the log with [WavelogGate](/waveloggate).
 
-## Get it
+## Try the demo
 
+Test Wavelog and its features at [demo.wavelog.org](https://demo.wavelog.org). Log in with username `demo` and password `demo`.
+
+## Set it up
+
+### Docker (easiest)
+
+Start with the prebuilt image and Docker Compose. See the [Docker guide](https://docs.wavelog.org/getting-started/installation/docker/).
+
+### Classic LAMP stack (recommended)
+
+| Component | Requirement |
+| --- | --- |
+| **OS** | 64-bit Linux (highly recommended). Windows may work. 32-bit is no longer supported. |
+| **Web server** | Apache2 (recommended) or nginx |
+| **PHP** | 8.2 to 8.5 |
+| **Database** | MySQL 8+ or MariaDB 10.11+ |
+
+For the steps, see the [Linux guide](https://docs.wavelog.org/getting-started/installation/linux/).
+
+## Help and documentation
+
+- [Wavelog documentation](https://docs.wavelog.org/)
+- For support, [open an issue on GitHub](https://github.com/wavelog/wavelog/issues) with as much detail as you can, so the problem can be reproduced.
+
+## Contribute
+
+Code, documentation and translations are all welcome. Pull requests go to the `dev` branch only, one feature per pull request. See the [contributing guidelines](https://docs.wavelog.org/project/contributing/) and the [translations guide](https://docs.wavelog.org/developer/translations/).
+
+## Links
+
+- [wavelog.org](https://www.wavelog.org/)
 - [Wavelog on GitHub](https://github.com/wavelog/wavelog)
+- [Releases](https://github.com/wavelog/wavelog/releases)
