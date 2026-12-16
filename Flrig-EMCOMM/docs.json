@@ -1,0 +1,40 @@
+{
+  "$schema": "https://context7.com/schema/docs7.json",
+  "name": "My docs",
+  "colors": {
+    "primary": "#16A34A"
+  },
+  "navigation": {
+    "groups": [
+      
+        "group": "Guide",
+        "pages": ["index"]
+      
+  "filterSidebar": true
+}
+  "consentBanner": true,
+  "integrations": {
+    "ga4": { "measurementId": "G-XXXXXXXXXX" }
+	
+  "agentSetup": [
+    {
+      "title": "Copy prompt",
+      "description": "Paste it into Claude Code, Cursor or any agent.",
+      "copy": "Set up Acme in this project. Read https://docs.acme.com/llms.txt first."
+    },
+    {
+      "title": "Copy remote MCP URL",
+      "copy": "https://mcp.acme.com/mcp"
+    },
+    {
+      "title": "Copy skills command",
+      "copy": "npx skills add acme/skills"
+    },
+    {
+      "title": "See all agent resources",
+      "href": "/agent-resources"
+    }
+  ]
+}
+  }
+}
