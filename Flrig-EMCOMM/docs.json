@@ -6,16 +6,20 @@
   },
   "navigation": {
     "groups": [
-      
+      {
         "group": "Guide",
         "pages": ["index"]
-      
-  "filterSidebar": true
-}
+      }
+    ]
+  },
+  "filterSidebar": true,
   "consentBanner": true,
   "integrations": {
     "ga4": { "measurementId": "G-XXXXXXXXXX" }
-	
+  },
+  "feedback": {
+    "thumbsRating": true
+  },
   "agentSetup": [
     {
       "title": "Copy prompt",
@@ -35,6 +39,4 @@
       "href": "/agent-resources"
     }
   ]
-}
-  }
-}
+}
